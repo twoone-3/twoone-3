@@ -1,5 +1,3 @@
-![Header](https://capsule-render.vercel.app/api?type=Waving&color=timeGradient&height=200&animation=fadeIn&section=header&text=twoone-3&fontSize=60)
-
 # Hi there 👋.
 
 #### Statistical Data
@@ -41,6 +39,3 @@
 
 ![Windows 11](https://img.shields.io/badge/Windows%2011-%230079d5.svg?style=for-the-badge&logo=windows11&logoColor=white)
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
-
-#### Visitors (Since 2026/12/19)
-![](https://count.getloli.com/get/@twoone-3?theme=rule34)
